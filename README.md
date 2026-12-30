@@ -26,6 +26,7 @@
 *Our UCPE introduces a geometry-consistent alternative to Plücker rays as one of the core contributions, enabling better generalization in Transformers. We hope to inspire future research on camera-aware architectures.
 
 ## 📢 Updates
+- \[2026.12.08\] 🔥 **Check our latest work [SurfShot]([https://www.worldlabs.ai/](https://leeby68.github.io/SurfShot/)([arXiv](https://arxiv.org/pdf/2612.18434))
 - \[2026.12.08\] 🔥 **UCPE is used in [World Labs](https://www.worldlabs.ai/)' [Atlas](https://worldlabs.ai/blog/atlas-paper)** ([tech report](https://arxiv.org/abs/2612.12474))
 - \[2026.05.14\] 🔥 **UCPE is used in NVIDIA's [SANA-WM](https://nvlabs.github.io/Sana/WM/)**
 - \[2026.04.12\] 📦 **Raw 4K Panoramic Videos** released on [HuggingFace](https://huggingface.co/datasets/chengzhag/UCPE) — skips CameraBench and PanFlow curation; also provides ERP videos for PanShot (YouTube now serves 360° videos in EAC format, breaking the original download script).
